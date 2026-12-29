@@ -1,5 +1,4 @@
-# Downloaded binary/content payloads (host on Internet Archive, not Git)
-raw/
+# Temporary files
 *.part
 *.tmp
 

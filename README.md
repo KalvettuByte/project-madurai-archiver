@@ -28,7 +28,7 @@ Mirrors the full live catalog from [**projectmadurai.org/pmworks.html**](https:/
 
 ## Preservation Standard
 
-Project Madurai PDFs are compact, native searchable vector Tamil text PDFs — **no compression, no linearization, and zero modifications** are applied to original bytes. All rich bibliographic metadata (`title`, `creator`, `subject` genres, `contributor: Project Madurai`, `publisher: Project Madurai`, `source`, `external-identifier: urn:project-madurai:pmXXXX`, `language: tam`) is preserved in [`catalog_index.json`](catalog_index.json) and attached at the Internet Archive item level.
+Project Madurai PDFs are compact, native searchable vector Tamil text PDFs **no compression, no linearization, and zero modifications** are applied to original bytes. All rich bibliographic metadata (`title`, `creator`, `subject` genres, `contributor: Project Madurai`, `publisher: Project Madurai`, `source`, `external-identifier: urn:project-madurai:pmXXXX`, `language: tam`) is preserved in [`catalog_index.json`](catalog_index.json) and attached at the Internet Archive item level.
 
 ## Files in This Repository
 
