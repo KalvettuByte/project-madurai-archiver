@@ -1,0 +1,14 @@
+# Downloaded binary/content payloads (host on Internet Archive, not Git)
+raw/
+*.part
+*.tmp
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Secrets / credentials
+ia.ini
+*.conf
+.env
